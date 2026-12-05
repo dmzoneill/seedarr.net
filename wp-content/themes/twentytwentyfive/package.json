@@ -17,10 +17,10 @@
 		"npm": ">=10.2.3"
 	},
 	"devDependencies": {
-		"@wordpress/browserslist-config": "^7.2.0",
-		"postcss": "^8.5.33",
+		"@wordpress/browserslist-config": "^7.3.0",
+		"postcss": "^8.5.34",
 		"postcss-cli": "^12.0.0",
-		"cssnano": "^9.9.0"
+		"cssnano": "^10.0.0"
 	},
 	"browserslist": [
 		"extends @wordpress/browserslist-config"
